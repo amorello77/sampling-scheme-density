@@ -29,7 +29,7 @@ The published runs left 45 cells (w, k, σ) unfinished. **Ten are now settled ex
 | 3 | 4 | 4 | 7,026 | 7,024 | **7,024** | Better scheme, meets the published bound |
 | 2 | 13 | 2 | 17,490 | 17,480 | **17,480** | Better scheme, meets the published bound |
 
-"Published best" is the best scheme in the authors' solver logs. Those ten runs stopped before finishing, so a large gap such as 4,991 to 2,344 mostly reflects an early stop. One cell with no published run, w = 6, k = 7, σ = 2, is also settled, at 1,892.
+"Published best" is the best scheme in the authors' solver logs. It is not a survey of every known construction. Those ten runs stopped before finishing, so a large gap such as 4,991 to 2,344 mostly reflects an early stop. One cell with no published run, w = 6, k = 7, σ = 2, is also settled, at 1,892.
 
 Three lower bounds are described in [docs/bounds.md](docs/bounds.md):
 
