@@ -34,4 +34,4 @@ if __name__=='__main__':
     for a in sorted(range(1,n),key=lambda a:abs(a-n/2)):
         st,c,f,t=run(w,k,s,a,tl); print(w,k,s,'a=',a,st,c,round(t,1),flush=True)
         if f:
-            json.dump(f,open(f"{os.path.dirname(os.path.abspath(__file__))}/../.cache/sols/w{w}-k{k}-s{s}-{c}.json",'w')); break
+            json.dump(f,open(os.path.dirname(os.path.abspath(__file__))+f"/../.cache/sols/w{w}-k{k}-s{s}-{c}.json",'w')); break

@@ -16,8 +16,8 @@
 | `best_lower` | Highest lower bound |
 | `status_now` | `optimal` if the last two agree, otherwise `open` |
 
-Files for the settled cells and for w = 6, k = 3 are in [schemes](../schemes). Six other cells have a `this_work_scheme` value but no scheme file. Five of them only match or fall short of a published optimum. The sixth, w = 5, k = 4, σ = 2 at 145, has no published run, so that value can't be checked from this repository yet.
+The [schemes](../schemes) folder has a file for every scheme that beats or settles a published result, and for the cells with no published scheme. Five other cells have a `this_work_scheme` value but no file, because it only matches or falls short of a published optimum.
 
 Bound 3 has no column, because bound 2 is higher in every cell of this table where bound 3 is above the published formula.
 
-`best_known` does not include constructions from other papers, and in some open cells those are better. At w = 9, k = 1, σ = 3, our own version of an anchor scheme in the style of the [anti-lexicographic SUS-anchor](https://arxiv.org/abs/2606.01190) charges 11,933, against 15,513 in the published log and a lower bound of 11,814. Cells marked `optimal` are not affected, because no scheme can go below the lower bound.
+`best_known` does not survey constructions from other papers, which may be better in open cells. The one outside construction compared so far is an anchor in the style of the [anti-lexicographic SUS-anchor](https://arxiv.org/abs/2606.01190), and no cell has a `best_known` value above it. Cells marked `optimal` are not affected, because no scheme can go below the lower bound.

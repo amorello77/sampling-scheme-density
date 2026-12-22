@@ -22,6 +22,9 @@ These need everything in `requirements.txt` and write to `.cache/` in the main f
 |---|---|
 | `bounds.py` | The published bound and bound 1 |
 | `eqsat.py`, `tight.py` | Find schemes with every cycle at its minimum, with one exception or none. These found the k = 2 and k ≡ 1 (mod w) schemes |
+| `anchors.py` | Starting schemes in the style of the anti-lexicographic SUS-anchor, with two adaptations to larger k |
+| `anneal.py` | Improve a scheme by simulated annealing. The source of most 3- and 4-letter schemes |
+| `cpmin.py`, `lpmaster.py` | The same task by CP-SAT, and an exact search that adds the walks of bound 2. Weaker so far |
 | `ihs.py` | Exact search by conflict groups, used for k = 3 |
 | `reprove.py` | Pick a smaller set of groups that still forces the bound, and prove it again |
 | `cyclp2.py` | Bound 2 by linear program, using symmetry |
