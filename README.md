@@ -44,7 +44,7 @@ Three lower bounds are described in [docs/bounds.md](docs/bounds.md):
 
 ### Better schemes for 3 and 4 letters
 
-Every open cell with 3 or 4 letters now has a scheme within 4% of its lower bound, and those with k ≡ 1 (mod w) are within 0.3%. The one exception is w = 7, k = 8, σ = 3, which has no scheme yet. In 19 cells the scheme beats the published run, and four of those are settled above. Five more cells had a published run but no scheme in its log.
+Every open cell with 3 or 4 letters now has a scheme within 4% of its lower bound, and those with k ≡ 1 (mod w) are within 0.3%. In 19 cells the scheme beats the published run, and four of those are settled above. Six more cells had a published run but no scheme in its log.
 
 Most of these schemes start from a known construction, the [anti-lexicographic SUS-anchor](https://arxiv.org/abs/2606.01190), adapted here to larger k and then improved by simulated annealing. For k = 1 most of the gain comes from that construction, not from the search. The schemes have been compared with the published logs and with the anchor alone, not with every known construction.
 
@@ -53,10 +53,10 @@ Most of these schemes start from a known construction, the [anti-lexicographic S
 | w | k | σ | Published best | Anchor alone | After search | Lower bound |
 |---:|---:|---:|---:|---:|---:|---:|
 | 6 | 2 | 3 | 2,245 | 1,747 | 1,681 | 1,654 |
-| 8 | 2 | 3 | 14,577 | 12,264 | 11,922 | 11,817 |
+| 8 | 2 | 3 | 14,577 | 12,264 | 11,918 | 11,817 |
 | 9 | 1 | 3 | 15,513 | 11,933 | 11,827 | 11,814 |
 | 5 | 6 | 3 | 67,022 | 48,588 | 48,322 | 48,315 |
-| 6 | 2 | 4 | 18,087 | 17,590 | 16,809 | 16,396 |
+| 6 | 2 | 4 | 18,087 | 17,590 | 16,805 | 16,396 |
 | 4 | 5 | 4 | 118,383 | 87,465 | 87,386 | 87,384 |
 
 The full table, with every bound for all 111 cells, is [results/record_table.csv](results/record_table.csv). Its columns are explained in [results/README.md](results/README.md).
@@ -88,7 +88,7 @@ python code/check_baseline.py sampling-scheme-analysis
 | Path | Contents |
 |---|---|
 | [results/](results) | The table of all cells |
-| [schemes/](schemes) | 41 schemes found here, as explicit lists |
+| [schemes/](schemes) | 42 schemes found here, as explicit lists. The largest is compressed with gzip |
 | [certificates/](certificates) | Data that proves the lower bounds without rerunning the search |
 | [docs/bounds.md](docs/bounds.md) | Statements and proofs of the bounds |
 | [code/](code) | Checking programs and search programs |

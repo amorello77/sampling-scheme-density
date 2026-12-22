@@ -34,6 +34,6 @@ These need everything in `requirements.txt` and write to `.cache/` in the main f
 
 ## File formats
 
-- `schemes/w{w}-k{k}-s{σ}-{charged}.json`: the offset (0 to w − 1) for each window of length w + k − 1, in base-σ order with the leftmost letter most significant.
+- `schemes/w{w}-k{k}-s{σ}-{charged}.json`: the offset (0 to w − 1) for each window of length w + k − 1, in base-σ order with the leftmost letter most significant. A name ending in `.gz` is the same file compressed with gzip.
 - `certificates/walks-*.json`: closed walks as lists of (w+k)-mers, each with an integer weight in units of 10⁻⁹.
 - `certificates/conflicts-*.json`: groups of [cycle, extra charges allowed] that cannot all hold at once.
