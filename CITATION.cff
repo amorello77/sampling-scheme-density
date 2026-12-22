@@ -1,0 +1,8 @@
+cff-version: 1.2.0
+message: "Work in progress. Please cite the specific commit and the parameters (w, k, sigma) you used."
+title: "Exact optima and lower bounds for the density of forward sampling schemes"
+type: dataset
+authors:
+  - family-names: Morello
+    given-names: Adam
+repository-code: "https://github.com/amorello77/sampling-scheme-density"
